@@ -28,10 +28,10 @@
     "replacements:build": "node scripts/build-replacements.mjs"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "esbuild": "0.28.2",
-    "fast-check": "4.10.2",
-    "module-replacements": "3.4.0",
+    "fast-check": "4.11.0",
+    "module-replacements": "3.5.0",
     "typescript": "7.0.2"
   }
 }
